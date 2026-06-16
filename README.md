@@ -44,7 +44,7 @@ Users can register, log in, add transactions, and view dynamic reports for expen
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Jerrwin/Expense-Tracker.git
+https://github.com/thesumitkrsingh/Expense-Tracker.git
 ```
 2. Import the backend Spring Boot project in IntelliJ IDEA.
 3. Set up MySQL database using MySQL Workbench:
